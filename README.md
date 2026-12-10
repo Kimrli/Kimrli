@@ -26,7 +26,7 @@ Due to personal circumstances, I was unable to continue developing this Java ver
 
 ## 🛠️ Technologies & skills
 
-I'm particularly interested in building graphical user interfaces and tools that make data workflows easier, both on the desktop and in the browser.
+Roughly in order of how confident I feel with them.
 
 - **Comfortable with:** Python (pandas, scikit-learn, NumPy), Java/JavaFX, Django, Git/GitHub
 - **Familiar with:** JavaScript, HTML, Julia
