@@ -16,7 +16,9 @@ Here are some ideas to get you started:
 -->
 🚧 Profile in progress — I'm currently putting this page together.
 
-I study bioinformatics at Charles University in Prague and enjoy building software around data, from ancient mitochondrial DNA to historical colour photographs. This page showcases a selection of my projects.
+I'm currently studying bioinformatics at Charles University in Prague. I enjoy working with data and developing software, and I like finding ways to make things a little easier.
+
+This page brings together some of the projects I've worked on.
 
 ## Selected projects
 
@@ -50,7 +52,15 @@ I'm particularly interested in building graphical user interfaces and tools that
 
 **Learning:** R, Bash and the Linux command line
 
-**On the side:** 3D modelling and printing (FreeCAD, OpenSCAD, Blender), LaTeX, office software
+**On the side:** LaTeX, Obsidian (proficient), office software
+
+## Beyond the code
+
+Outside my studies, I'm a maker of small things: I design models in OpenSCAD, Blender or FreeCAD and print them on my Prusa, and I also embroider, weave bracelets and make little beaded figurines.
+
+Every hobby that involves materials eventually gets its own inventory because I can't resist organising and automating things (and yes, there are databases for keeping track of yarn and beads).
+
+💬 Ask me about why cataloguing books is a perfectly reasonable weekend project.
 
 ## Get in touch
 
