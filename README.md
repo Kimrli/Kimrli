@@ -44,7 +44,7 @@ Due to personal circumstances, I was unable to continue developing this Java ver
 
 I'm particularly interested in building graphical user interfaces and tools that make data workflows easier, both on the desktop and in the browser.
 
-**Comfortable with:** Python (pandas, scikit-learn, NumPy), Java/JavaFX, Django, Git/GitHub, CI
+**Comfortable with:** Python (pandas, scikit-learn, NumPy), Java/JavaFX, Django, Git/GitHub, CLI
 
 **Familiar with:** JavaScript, HTML, Julia
 
