@@ -46,7 +46,7 @@ I'm particularly interested in building graphical user interfaces and tools that
 
 **Familiar with:** JavaScript, HTML, Julia
 
-**Some experience with:** C/C++, C#, SQL
+**Some experience with:** C/C++, C#, CSS, SQL
 
 **Learning:** R, Bash and the Linux command line
 
