@@ -1,21 +1,5 @@
 # Hi there 👋
 
-<!--
-**Kimrli/Kimrli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-🚧 Profile in progress — I'm currently putting this page together.
-
 I'm currently studying bioinformatics at Charles University in Prague. I enjoy working with data and developing software, and I like finding ways to make things a little easier.
 
 This page brings together some of the projects I've worked on.
@@ -60,7 +44,7 @@ Outside my studies, I'm a maker of small things: I design models in OpenSCAD, Bl
 
 Every hobby that involves materials eventually gets its own inventory because I can't resist organising and automating things (and yes, there are databases for keeping track of yarn and beads).
 
-💬 Ask me about why cataloguing books is a perfectly reasonable weekend project.
+💬 Ask me about: ancient mtDNA analysis, building GUIs, or why cataloguing books is a perfectly reasonable weekend project.
 
 # Get in touch
 
