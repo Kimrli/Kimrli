@@ -38,6 +38,20 @@ Due to personal circumstances, I was unable to continue developing this Java ver
 
 **Links:** [Java GUI (outdated)](https://gitlab.mff.cuni.cz/kimroval/Color-Screen-GUI) · [Color-Screen (current development)](https://github.com/janhubicka/Color-Screen) · [Bachelor's thesis](http://hdl.handle.net/20.500.11956/193081)
 
+## Technologies & skills
+
+I'm particularly interested in building graphical user interfaces and tools that make data workflows easier, both on the desktop and in the browser.
+
+**Comfortable with:** Python (pandas, scikit-learn, NumPy), Java, Django, Git/GitHub, CI
+
+**Familiar with:** JavaScript, HTML, Julia
+
+**Some experience with:** C/C++, C#, SQL
+
+**Learning:** R, Bash and the Linux command line
+
+**On the side:** 3D modelling and printing (FreeCAD, OpenSCAD, Blender), LaTeX, office software
+
 ## Get in touch
 
 📫 [linda.ludmila.kimrova+github@gmail.com](mailto:linda.ludmila.kimrova+github@gmail.com)
