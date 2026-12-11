@@ -47,4 +47,4 @@ ancient mtDNA analysis, building GUIs, or why cataloguing books is a perfectly r
 
 ## Get in touch
 
-📫 [linda.ludmila.kimrova+github@gmail.com](mailto:linda.ludmila.kimrova+github@gmail.com)
+📫 [linda.ludmila.kimrova+github@gmail.com](mailto:linda.ludmila.kimrova+github@gmail.com)  · [LinkedIn](https://www.linkedin.com/in/linda-kimrov%C3%A1-869a75455/)
